@@ -3,7 +3,7 @@
 <h1> Hi there 👋 </h1>
 
 <h2> Who am I, you ask? 🤔 </h2>
-🤵🏻 Floruta Raul, 24yo, Romanian 🇷🇴<br/>
+🤵🏻 Floruta Raul, 25yo, Romanian 🇷🇴<br/>
 💻 SidTech Projects Developments CEO <br/>
 
 
